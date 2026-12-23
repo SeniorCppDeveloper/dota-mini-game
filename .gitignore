@@ -1,0 +1,4 @@
+﻿__pycache__/
+*.pyc
+offsets.json
+client_dll.json
